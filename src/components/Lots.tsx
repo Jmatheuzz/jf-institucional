@@ -10,7 +10,6 @@ const Lots = () => {
     async function getData(){
       const {data} = await axios.get('http://localhost:8000/api/imoveis/public?tipo=Lote');
       setLotes(data);
-      console.log(data);
     }
 
     getData();
@@ -34,7 +33,7 @@ const Lots = () => {
             <div key={lot.id} className="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-all duration-300 transform hover:-translate-y-2">
               <div className="relative">
                 <img 
-                  src={lot.fotos[0].url} 
+                  src={lot.fotos[0].url}
                   alt={lot.title}
                   className="w-full h-48 object-cover"
                 />
